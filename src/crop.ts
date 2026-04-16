@@ -80,7 +80,7 @@ export async function cropPdf(arrayBuffer: ArrayBuffer, platform: string = 'auto
 
     // Calculate center crop region
     const cropX = (pageWidth - targetSize.width) / 2;
-    const cropY = (pageHeight - targetSize.height) / 2;
+    const cropY = (height - targetSize.height) / 2;
 
     // Set the page crop box
     page.setCropBox(cropX, cropY, cropX + targetSize.width, cropY + targetSize.height);
