@@ -1,0 +1,6 @@
+name = "label-crop-api"
+main = "src/index.ts"
+compatibility_date = "2024-06-20"
+
+[observability]
+enabled = true
